@@ -1,0 +1,15 @@
+{
+  "id": "/new",
+  "name": "Claude 工作台",
+  "short_name": "Claude",
+  "start_url": "/new",
+  "scope": "/",
+  "display": "standalone",
+  "launch_handler": { "client_mode": "navigate-new" },
+  "background_color": "#f7f6f3",
+  "theme_color": "#f7f6f3",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

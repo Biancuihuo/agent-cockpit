@@ -1,0 +1,8 @@
+{
+  "name": "employee-workspace-v2-server",
+  "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "scripts": { "test": "node --test ../tests/" },
+  "dependencies": { "ws": "8.18.3" }
+}

@@ -1,0 +1,11 @@
+{
+	"name": "dsh-cc-bridge",
+	"version": "0.1.1",
+	"description": "DSH Workbench 原生面板的本机桥（host 插件）：直接调用 DSH 会话服务，提供 RPC、会话事件流与运行状态流",
+	"type": "module",
+	"main": "index.js",
+	"exports": {
+		".": "./index.js",
+		"./package.json": "./package.json"
+	}
+}
